@@ -42,7 +42,7 @@ Excited to receive the NSF ACCESS allocation for our projects in Emerging Challe
 
 <font>
 <b>Congratulations</b> to Reet and team on the acceptance of their paper at <b>EMNLP 2026</b>: <i><a href="https://aclanthology.org/2026.findings-emnlp.1828/" target="_blank" style="color: #0645ad;">Contextualized Divergence Detection in Health Advice: A Benchmark and Analysis</a>.</i> 
-</font> <br/>
+</font> <br/><br/>
 
 <font color="brown"><i> June, 2026</i></font> <br/>
 <font> 
