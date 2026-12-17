@@ -30,7 +30,7 @@ AI holds great promise for improving human communication and interaction. Howeve
 <font color="brown"><i> Dec, 2026</i></font> <br/>
 <font> 
 Excited to receive the NSF ACCESS allocation for our projects in Emerging Challenges in Healthcare: LLM-enhanced workflow in rural primary care portals for 2026-2027. We thank the NSF ACCESS program for supporting this research.
-</font> <br/>
+</font> <br/> <br/>
 
 <font>
 Congratulations to Joey and team on the acceptance of their paper at <b>AAAI 2027</b>: <i><a href="https://arxiv.org/abs/2601.13178" target="_blank" style="color: #0645ad;">Medical Triage as Pairwise Ranking: A Benchmark for Urgency in Patient Messages</a>.</i>
