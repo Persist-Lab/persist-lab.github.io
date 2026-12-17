@@ -30,19 +30,19 @@ AI holds great promise for improving human communication and interaction. Howeve
 <font color="brown"><i> Dec, 2026</i></font> <br/>
 <font> 
 Excited to receive the NSF ACCESS allocation for our projects in Emerging Challenges in Healthcare: LLM-enhanced workflow in rural primary care portals for 2026-2027. We thank the NSF ACCESS program for supporting this research.
-</font> <br/><br/>
+</font> <br/>
 
 <font>
-Congratulations to Joey and team on the acceptance of their paper at <b>AAAI 2027</b>: <i><a href="https://arxiv.org/abs/2601.13178" target="_blank" style="color: #0645ad;">Medical Triage as Pairwise Ranking: A Benchmark for Urgency in Patient Messages</a>.</i>
-</font> <br/><br/>
+<b>Congratulations</b> to Joey and team on the acceptance of their paper at <b>AAAI 2027</b>: <i><a href="https://arxiv.org/abs/2601.13178" target="_blank" style="color: #0645ad;">Medical Triage as Pairwise Ranking: A Benchmark for Urgency in Patient Messages</a>.</i>
+</font> <br/>
 
 <font>
-Congratulations to Roshnik and team on the acceptance of their paper at <b>JMIR</b>: <i><a href="https://preprints.jmir.org/preprint/104323" target="_blank" style="color: #0645ad;">Characterizing Patient Portal Usage and Implications: A Data-driven Analysis on a Rural Population</a>.</i> 
-</font> <br/><br/>
+<b>Congratulations</b> to Roshnik and team on the acceptance of their paper at <b>JMIR</b>: <i><a href="https://preprints.jmir.org/preprint/104323" target="_blank" style="color: #0645ad;">Characterizing Patient Portal Usage and Implications: A Data-driven Analysis on a Rural Population</a>.</i> 
+</font> <br/>
 
 <font>
-Congratulations to Reet and team on the acceptance of their paper at <b>EMNLP 2026</b>: <i><a href="https://aclanthology.org/2026.findings-emnlp.1828/" target="_blank" style="color: #0645ad;">Contextualized Divergence Detection in Health Advice: A Benchmark and Analysis</a>.</i> 
-</font> <br/><br/>
+<b>Congratulations</b> to Reet and team on the acceptance of their paper at <b>EMNLP 2026</b>: <i><a href="https://aclanthology.org/2026.findings-emnlp.1828/" target="_blank" style="color: #0645ad;">Contextualized Divergence Detection in Health Advice: A Benchmark and Analysis</a>.</i> 
+</font> <br/>
 
 <font color="brown"><i> June, 2026</i></font> <br/>
 <font> 
