@@ -32,16 +32,16 @@ AI holds great promise for improving human communication and interaction. Howeve
 Happy to announce our NSF Access grant (CIS262241), Emerging Challenges in Healthcare: LLM-enhanced workflow in rural primary care portals, 400k credits, 2026-2027
 </font> <br/>
 
-<font> 
-Congratulations to Joey and team on the acceptance of their paper at <b>AAAI 2027</b>! Joseph Gatto, Roshnik Rahat, Timothy E. Burdick, Philip Resnik, Sarah DeLozier, Sarah M. Preum. <i>Medical Triage as Pairwise Ranking: A Benchmark for Urgency in Patient Messages.</i> The 41st Annual AAAI Conference on Artificial Intelligence (AAAI), 2027.
+<font>
+Congratulations to Joey and team on the acceptance of their paper at <b>AAAI 2027</b>! Joseph Gatto, Roshnik Rahat, Timothy E. Burdick, Philip Resnik, Sarah DeLozier, Sarah M. Preum. <i><a href="https://arxiv.org/abs/2601.13178" target="_blank" style="color: #0645ad;">Medical Triage as Pairwise Ranking: A Benchmark for Urgency in Patient Messages</a>.</i> The 41st Annual AAAI Conference on Artificial Intelligence (AAAI), 2027.
 </font> <br/><br/>
 
-<font> 
-Congratulations to Roshnik and team on the acceptance of their paper at <b>JMIR</b>! Roshnik Rahat, Jialin, Yang, Parker Seegmiller, Paul Barr, Timothy E. Burdick, Sarah M. Preum. Characterizing Patient Portal Usage and Implications: A Data-driven Analysis on a Rural Population. Journal of Medical Internet Research (JMIR), 2027.
+<font>
+Congratulations to Roshnik and team on the acceptance of their paper at <b>JMIR</b>! Roshnik Rahat, Jialin Yang, Parker Seegmiller, Paul Barr, Timothy E. Burdick, Sarah M. Preum. <i><a href="https://preprints.jmir.org/preprint/104323" target="_blank" style="color: #0645ad;">Characterizing Patient Portal Usage and Implications: A Data-driven Analysis on a Rural Population</a>.</i> Journal of Medical Internet Research (JMIR), 2027.
 </font> <br/><br/>
 
-<font> 
-Congratulations to Reet and team on the acceptance of their paper at <b>EMNLP 2026</b>! Reet Kothari, Sirajum Munir, Madhusudan Basak, Sarah M. Preum. Contextualized Divergence Detection in Health Advice: A Benchmark and Analysis. The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026.
+<font>
+Congratulations to Reet and team on the acceptance of their paper at <b>EMNLP 2026</b>! Reet Kothari, Sirajum Munir, Madhusudan Basak, Sarah M. Preum. <i><a href="https://aclanthology.org/2026.findings-emnlp.1828/" target="_blank" style="color: #0645ad;">Contextualized Divergence Detection in Health Advice: A Benchmark and Analysis</a>.</i> The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026.
 </font> <br/><br/>
 
 <font color="brown"><i> June, 2026</i></font> <br/>
