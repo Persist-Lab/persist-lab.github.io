@@ -29,7 +29,7 @@ AI holds great promise for improving human communication and interaction. Howeve
 
 <font color="brown"><i> Dec, 2026</i></font> <br/>
 <font> 
-Happy to announce our NSF Access grant (CIS262241), Emerging Challenges in Healthcare: LLM-enhanced workflow in rural primary care portals, 400k credits, 2026-2027
+Excited to receive the NSF ACCESS allocation for our projects in Emerging Challenges in Healthcare: LLM-enhanced workflow in rural primary care portals for 2026-2027. We thank the NSF ACCESS program for supporting this research.
 </font> <br/>
 
 <font>
